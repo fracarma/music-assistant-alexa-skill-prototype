@@ -44,7 +44,7 @@ def replace_ip_in_url(url, hostname):
     if not url:
         return url
     try:
-        new_url = re.sub(r'^https?://[^/]+', hostname, url)
+        new_url = re.sub(r'^https?://\d+\.\d+\.\d+\.\d+(?::\d+)?', hostname, url)
     except re.error:
         return url.replace(' ', '%20')
     return new_url.replace(' ', '%20')
