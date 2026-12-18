@@ -27,7 +27,11 @@
             "mette la musica",
             "mette la musica per favore",
             "accendi la musica",
-            "accendi la musica per favore"
+            "accendi la musica per favore",
+            "riprodurre audio",
+            "riproduci audio",
+            "riprodurre musica",
+            "riproduci musica"
           ]
         },
         {
@@ -49,7 +53,7 @@
         },
         {
           "name": "AMAZON.StopIntent",
-          "samples" : [
+          "samples": [
             "puoi mettere in pausa"
           ]
         },
@@ -59,9 +63,18 @@
         {
           "name": "AMAZON.StartOverIntent"
         },
-        {"name": "AMAZON.NextIntent", "samples": []},
-        {"name": "AMAZON.PreviousIntent", "samples": []},
-        {"name": "AMAZON.FallbackIntent", "samples": []}
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
       ]
     }
   }
